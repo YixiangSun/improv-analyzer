@@ -10,7 +10,7 @@ Give it a video of yourself or another musician soloing. You get the same video 
 
 At the end, every good lick is replayed twice, once at full speed and once at 60%, so you can learn it. You also get the score as a PDF and a MIDI file.
 
-![Layout of the annotated video](assets/preview.png)
+![A few bars of an annotated video: a red phrase, then a green one](assets/demo.gif)
 
 ## Two ways to use it
 
