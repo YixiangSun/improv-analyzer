@@ -12,6 +12,14 @@ At the end, every good lick is replayed twice, once at full speed and once at 60
 
 ![Layout of the annotated video](assets/preview.png)
 
+## Two ways to use it
+
+**Review your own playing.** See which phrases work, where you miss the changes, and where your time slips.
+
+**Study the masters.** Give it a clip of a player you admire, such as Joe Pass, Wes Montgomery or Charlie Parker. It transcribes the solo, shows how each phrase fits the chords, and collects the best licks at full speed and slowed down, with TAB, so you can learn them. For a master, notes outside the chord are treated as a choice to explain, not a mistake to fix.
+
+Recordings and solos by other musicians are usually under copyright. Keep those videos for your own practice unless you have permission to share them.
+
 ## Install
 
 **Claude Code**
@@ -32,6 +40,8 @@ Upload a video, with or without the chords:
 > Analyze my solo. The chords are Bb7 | Eb7 | Bb7 | Bb7 | Eb7 | Eo | Bb7 | Dm7b5 G7 | Cm7 | F7 | Bb7 G7 | Cm7 F7
 
 > Which licks are good in this video?
+
+> Here's a Wes Montgomery solo. Pull out his best licks and show me how they fit the changes.
 
 If you leave the chords out, the skill works them out from the backing and tells you what it assumed.
 
