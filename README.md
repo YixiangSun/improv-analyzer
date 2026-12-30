@@ -65,4 +65,8 @@ python3 scripts/render.py examples/song.json --work work --out example.mp4
 
 ## Credits
 
-Uses [Demucs](https://github.com/adefossez/demucs), [basic-pitch](https://github.com/spotify/basic-pitch), [librosa](https://librosa.org), [OpenCV](https://opencv.org) and [LilyPond](https://lilypond.org). The bundled font is a Latin subset of Noto Sans CJK, under the [SIL Open Font License](assets/fonts/OFL.txt).
+Uses [Demucs](https://github.com/adefossez/demucs), [basic-pitch](https://github.com/spotify/basic-pitch), [librosa](https://librosa.org), [OpenCV](https://opencv.org) and [LilyPond](https://lilypond.org).
+
+## License
+
+[MIT](LICENSE). The bundled font is a Latin subset of Noto Sans CJK and stays under the [SIL Open Font License](assets/fonts/OFL.txt).
