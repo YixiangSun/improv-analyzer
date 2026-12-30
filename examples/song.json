@@ -1,0 +1,24 @@
+{
+  "title": "Two-five-one in C",
+  "key": "C major",
+  "bpm": 140,
+  "bar1_time": 0.5,
+  "swing": 0.67,
+  "first_bar": 1,
+  "last_bar": 8,
+  "chords": ["Dm7", "G7", "Cmaj7", "Cmaj7"],
+  "notes": {
+    "1": "1 D4 3 0.5; 1.5 F4 2 0.5; 2 A4 1 0.5; 2.5 C5 1 0.5; 3 B4 1 0.5; 3.5 A4 1 0.5; 4 G4 2 0.5; 4.5 F4 2 0.5",
+    "2": "1 E4 2 0.5; 1.5 D4 3 0.5; 2 B3 3 1; 3 D4 3 0.5; 3.5 F4 2 0.5; 4 A4 1 0.5 slide; 4.5 B4 1 0.5",
+    "3": "1 C5 1 1.5; 2.5 G4 2 0.5; 3 E4 2 1.5",
+    "5": "2 Eb4 2 1; 3 Eb4 2 1; 4 Db4 3 0.5; 4.5 Eb4 2 0.5",
+    "6": "3 F4 2 1; 4 D4 3 1",
+    "7": "1 E4 2 1; 2 C4 3 2"
+  },
+  "uncertain": [[5, 4]],
+  "phrases": [
+    {"kind": "good", "from": [1, 1], "to": [3, 4.5], "text": "Lands on B, the 3rd of G7"},
+    {"kind": "off", "from": [5, 2], "to": [6, 1], "text": "Eb clashes with D"},
+    {"kind": "time", "from": [6, 3], "to": [7, 1], "text": "Dragging"}
+  ]
+}

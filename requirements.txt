@@ -1,0 +1,14 @@
+numpy
+scipy
+librosa>=0.10
+soundfile
+matplotlib
+pillow
+opencv-python-headless>=4.5
+demucs>=4.0
+onnxruntime
+pretty_midi
+mir_eval
+resampy
+# pinned: the look of the score depends on it. No wheel for Apple silicon or ARM: setup.sh asks for a system LilyPond there
+lilypond==2.25.12; platform_machine == "x86_64" or platform_machine == "AMD64"
